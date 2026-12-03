@@ -5,7 +5,7 @@
 
 - *2026.12*: &nbsp;🎉🎉🎉 Supported by **WACV 2027 doctoral consortium funding**! Thanks WACV, see you in Disney!
 
-- *2026.11*: &nbsp;🎉🎉🎉 My leading project on linear attention has been supported by NAIRR!
+- *2026.11*: &nbsp;🎉🎉🎉 My leading project on linear attention has been supported by **NAIRR Pilot**!
 
 - *2026.10*: &nbsp;🎉🎉🎉 Successfully passed the comprehensive exam!
 
