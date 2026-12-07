@@ -29,6 +29,12 @@
    code="https://github.com/JackYFL/ViT-AdaLA" %}
 
 {% include pub-card.html
+   venue="ArXiv" image="havist.png" year="2026" tags="cv efficiency vllm"
+   title="HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation"
+   authors="Yifan Li, Zheda Mai, Yu Kong"
+   paper="https://arxiv.org/pdf/2612.02732" %}
+
+{% include pub-card.html
    venue="ArXiv" image="IndustryNav.jpg" year="2025" tags="cv embodied vllm"
    title="IndustryNav: Exploring Spatial Reasoning of Embodied Agents in Dynamic Industrial Navigation"
    authors="Yifan Li*, Lichi Li*, Anh Dao*, Xinyu Zhou, Yicheng Qiao, Zheda Mai, Daeun Lee, Zichen Chen, Zhen Tan, Mohit Bansal, Yu Kong"
