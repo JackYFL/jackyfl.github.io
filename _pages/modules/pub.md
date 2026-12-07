@@ -29,7 +29,7 @@
    code="https://github.com/JackYFL/ViT-AdaLA" %}
 
 {% include pub-card.html
-   venue="ArXiv" image="havist.png" year="2026" tags="cv efficiency vllm"
+   venue="ArXiv" image="havist-stage1.png" year="2026" tags="cv efficiency vllm"
    title="HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation"
    authors="Yifan Li, Zheda Mai, Yu Kong"
    paper="https://arxiv.org/pdf/2612.02732" %}
